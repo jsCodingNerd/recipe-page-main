@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Recipe page challenge</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+  /*Font set up using local variable and static inter fonts.*/
+  @font-face {
+    font-family: 'outfit';
+    src: url('./assets/fonts/outfit/Outfit-VariableFont_wght.ttf') format('truetype-variation');
+    font-weight: 100 900;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: 'outfit';
+    src: url('./assets/fonts/outfit/static/Outfit-Black.ttf') format('truetype-variation');
+    font-weight: 100 900;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: 'outfit';
+    src: url('./assets/fonts/outfit/static/Outfit-Bold.ttf') format('truetype-variation');
+    font-weight: 100 900;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: 'outfit';
+    src: url('./assets/fonts/outfit/static/Outfit-ExtraBold.ttf') format('truetype-variation');
+    font-weight: 100 900;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: 'outfit';
+    src: url('./assets/fonts/outfit/static/Outfit-ExtraLight.ttf') format('truetype-variation');
+    font-weight: 100 900;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: 'outfit';
+    src: url('./assets/fonts/outfit/static/Outfit-Light.ttf') format('truetype-variation');
+    font-weight: 100 900;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: 'outfit';
+    src: url('./assets/fonts/outfit/static/Outfit-Medium.ttf') format('truetype-variation');
+    font-weight: 100 900;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: 'outfit';
+    src: url('./assets/fonts/outfit/static/Outfit-Regular.ttf') format('truetype-variation');
+    font-weight: 100 900;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: 'outfit';
+    src: url('./assets/fonts/outfit/static/Outfit-SemiBold.ttf') format('truetype-variation');
+    font-weight: 100 900;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: 'outfit';
+    src: url('./assets/fonts/outfit/static/Outfit-Thin.ttf') format('truetype-variation');
+    font-weight: 100 900;
+    font-style: normal;
+  }
+
+  :root{
+    --beige:hsl(30, 57%, 90%);
+    --white: hsl(0, 0%, 100%);
+    --brown: hsl(15, 21%, 49%);
+    --maroon: #6B1D3D; 
+    --font: 'outfit'; 
+
+  }
+
+  *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+  }
+
+  img{
+    display: block;
+    max-width: 100%;
+  }
+
+  html,body{
+    height: 100%;
+    font-family: var(--font);
+    background-color: var(--beige);
+    display: flex;
+    flex-direction: column;
+    
+  }
+
+  body{
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    
+  }
+
+  #img1{
+    height: 500px;
+    width: 800px;
+
+
+  }
+  .recipie-card{
+    background-color: var(--white);
+    border-radius: 12px;
+    padding: 2rem;
+    margin: 60px;
+    max-width: 45rem;
+  }
+  </style>
+</head>
+<body>
+  <main class="recipie-card">
+    <img src="assets/images/image-omelette.jpeg" alt="Picture of a dish" id="img1">
+    <h1 class="card-name">Simple Omelette Recipe</h1>  
+
+  <p class="first-sentence">An easy and quick dish, perfect for any meal. This classic omelette combines beaten eggs cooked 
+  to perfection, optionally filled with your choice of cheese, vegetables, or meats.</p>
+
+  <p class="prep-time">Preparation time</p>
+    <ul>
+      <li>Total: Approximately 10 minutes</li>  
+      <li>Preparation: 5 minutes</li>
+      <li>Cooking: 5 minutes</li>
+    </ul>
+
+
+  <h2>Ingredients</h2>
+  <ul>
+    <li>2-3 large eggs</li>  
+    <li>Salt, to taste</li>
+    <li>Pepper, to taste</li>
+    <li>1 tablespoon of butter or oil</li>
+    <li>Optional fillings: cheese, diced vegetables, cooked meats, herbs</li>
+  </ul>
+
+  <h2>Instructions</h2>
+  <ol>
+    <li>Beat the eggs: In a bowl, beat the eggs with a pinch of salt and pepper until they are well mixed. 
+    You can add a tablespoon of water or milk for a fluffier texture.</li>
+
+    <li>Heat the pan: Place a non-stick frying pan over medium heat and add butter or oil.
+
+    <li>Cook the omelette: Once the butter is melted and bubbling, pour in the eggs. Tilt the pan to ensure 
+    the eggs evenly coat the surface.</li>
+
+    <li>Add fillings (optional): When the eggs begin to set at the edges but are still slightly runny in the 
+    middle, sprinkle your chosen fillings over one half of the omelette.</li> 
+
+    <li>Fold and serve: As the omelette continues to cook, carefully lift one edge and fold it over the 
+    fillings. Let it cook for another minute, then slide it onto a plate.</li>
+
+    <li>Enjoy: Serve hot, with additional salt and pepper if needed.</li>
+
+  </ol>
+
+  <h2>Nutrition</h2>  
+
+  <p class="para-below-nutrition"> table below shows nutritional values per serving without the additional fillings.</p>
+  <table>
+    <tr>
+      <td>Calories</td>
+      <td>277kcal</td>
+    </tr>
+
+    <tr>
+      <td>Carbs</td>
+      <td>0g</td>
+    </tr>
+
+    <tr>
+      <td>Protein</td>
+      <td>20g</td>
+    </tr>
+
+     <tr>
+      <td> Fat</td>
+      <td>22g</td>
+    </tr>
+  </table>
+  </main>
+  
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">Your Name Here</a>.
+  </div>
+</body>
+</html>
